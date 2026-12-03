@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smbashadev">GitHub</a> •
+  <a href="https://github.com/smbasha-fsdev">GitHub</a> •
   <a href="https://www.linkedin.com/in/shaikbasha-dev/">LinkedIn</a> •
   <a href="mailto:smbashadev@gmail.com">Email</a>
 </p>
@@ -432,8 +432,8 @@ This keeps each repository **focused, maintainable, easy to navigate, and recrui
 
 <p align="center">
 
-<a href="https://github.com/smbashadev">
-<img src="https://img.shields.io/badge/GitHub-smbashadev-black?style=for-the-badge&logo=github" alt="GitHub">
+<a href="https://github.com/smbasha-fsdev">
+<img src="https://img.shields.io/badge/GitHub-smbasha-fsdev-black?style=for-the-badge&logo=github" alt="GitHub">
 </a>
 
 <a href="https://www.linkedin.com/in/shaikbasha-dev/">
